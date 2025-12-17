@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosotros - ScrollSpy & Acordeón</title>
+  <link rel="shortcut icon" href="https://cdn-icons-png.flaticon.com/512/706/706195.png" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="imagen/LOGO.jpg" alt="logo" height="40">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#barraNavegacion">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="barraNavegacion">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Más</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+              <li><a class="dropdown-item" href="noticias.html">Noticias</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="text-center my-5">
+    <h1 class="fw-bold display-5 mb-3">Nuestra Organización</h1>
+    <p class="lead text-muted">Comprometidos con la innovación, el trabajo en equipo y el desarrollo tecnológico sostenible.</p>
+  </header>
+
+  <div class="container my-5">
+    <div class="row">
+      <aside class="col-md-4 mb-4">
+        <nav id="menuLateral" class="list-group">
+          <a class="list-group-item list-group-item-action" href="#seccion-historia">Historia</a>
+          <a class="list-group-item list-group-item-action" href="#seccion-vision">Visión</a>
+          <a class="list-group-item list-group-item-action" href="#seccion-filosofia">Filosofía</a>
+        </nav>
+
+        <div class="mt-4">
+          <button class="btn btn-outline-primary w-100" type="button" data-bs-toggle="collapse" data-bs-target="#contenidoAdicional">
+            Leer más info (Collapse)
+          </button>
+          <div class="collapse mt-2" id="contenidoAdicional">
+            <div class="card card-body">
+              Este es un componente "Collapse" independiente. Se usa para mostrar información adicional o detalles internos.
+            </div>
+          </div>
+        </div>
+      </aside>
+      <article class="col-md-8">
+        <div class="border rounded-2 bg-light p-3" data-bs-spy="scroll" data-bs-target="#menuLateral" data-bs-smooth-scroll="true" tabindex="0" style="height: 400px; overflow-y: auto;">
+
+          <section id="seccion-historia" class="pt-2">
+            <h4>Historia</h4>
+            <p>Nuestra empresa fue fundada con los principios de Bootstrap. Somos expertos en grillas y componentes, con una trayectoria sólida desde 2015.</p>
+            <p>Nos inspiramos en la simplicidad, la colaboración y la mejora continua. Desde nuestros inicios, buscamos brindar soluciones tecnológicas eficientes.</p>
+          </section>
+
+          <section id="seccion-vision" class="pt-2">
+            <h4>Visión</h4>
+            <p>Ser líderes en desarrollo web responsive y mobile-first, brindando soluciones rápidas y eficientes a nuestros clientes.</p>
+            <p>Creemos en la innovación constante, apoyándonos en metodologías ágiles y el aprendizaje continuo.</p>
+          </section>
+
+          <section id="seccion-filosofia" class="pt-2">
+            <h4>Filosofía</h4>
+            <p>Código limpio, utilidades simples y diseño coherente. Creemos en la transparencia, la responsabilidad social y la mejora continua.</p>
+            <p>Promovemos la colaboración, la diversidad y la confianza como base de todo proyecto exitoso.</p>
+          </section>
+
+        </div>
+      </article>
+    </div>
+
+    <hr class="my-5">
+    <section>
+      <h3 class="mb-4">Preguntas Frecuentes (Acordeón)</h3>
+      <div class="accordion" id="acordeonPreguntas">
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#respuestaUno">
+              ¿Qué es Bootstrap?
+            </button>
+          </h2>
+          <div id="respuestaUno" class="accordion-collapse collapse show" data-bs-parent="#acordeonPreguntas">
+            <div class="accordion-body">
+              <strong>Bootstrap</strong> es un framework CSS para desarrollar sitios web responsive y mobile-first. Permite crear interfaces consistentes y modernas usando clases predefinidas.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#respuestaDos">
+              ¿Qué beneficios ofrece Bootstrap?
+            </button>
+          </h2>
+          <div id="respuestaDos" class="accordion-collapse collapse" data-bs-parent="#acordeonPreguntas">
+            <div class="accordion-body">
+              Facilita el diseño de sitios web adaptables, acelera el desarrollo y proporciona componentes reutilizables como botones, tarjetas, formularios y más.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </div>
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <p class="h5 m-0">Proyecto Final ISIL &copy; 2025-II</p>
+    <p class="text-secondary">Curso: Diseño y Desarrollo Web</p>
+    <div class="d-flex justify-content-center gap-3">
+      <a href="#" class="text-primary fs-4"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="text-primary fs-4"><i class="bi bi-instagram"></i></a>
+      <a href="#" class="text-primary fs-4"><i class="bi bi-youtube"></i></a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

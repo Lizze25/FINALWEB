@@ -1,0 +1,20 @@
+.navbar {
+  font-weight: 500;
+}
+
+.carousel img {
+  border-radius: 6px;
+}
+
+.bloque {
+  transition: transform 0.2s ease;
+}
+.bloque:hover {
+  transform: scale(1.03);
+}
+
+footer {
+  font-size: 0.9rem;
+}
+
+
